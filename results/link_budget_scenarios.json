@@ -1,0 +1,146 @@
+[
+  {
+    "scenario": "理想无噪声基准",
+    "input": {
+      "P_tx_dBW": 10.0,
+      "G_tx_dBi": 3.0,
+      "L_feed_dB": 1.0,
+      "f_GHz": 2.4,
+      "d_km": 1.0,
+      "G_rx_dBi": 25.0,
+      "T_sys_K": 150.0,
+      "R_bps": 1000000.0,
+      "L_extra_dB": 0.0,
+      "EbN0_req_dB": 0.0
+    },
+    "output": {
+      "EIRP_dBW": 12.0,
+      "FSPL_dB": 100.04422483423212,
+      "P_rx_dBW": -63.044224834232125,
+      "C_N0_dBHz": 143.79486257521106,
+      "EbN0_actual_dB": 83.79486257521106,
+      "margin_dB": 83.79486257521106
+    },
+    "status": "✅ 闭合"
+  },
+  {
+    "scenario": "LEO S频段通信",
+    "input": {
+      "P_tx_dBW": 3.0,
+      "G_tx_dBi": 0.0,
+      "L_feed_dB": 1.0,
+      "f_GHz": 2.4,
+      "d_km": 500.0,
+      "G_rx_dBi": 15.0,
+      "T_sys_K": 300.0,
+      "R_bps": 100000.0,
+      "L_extra_dB": 3.0,
+      "EbN0_req_dB": 10.0
+    },
+    "output": {
+      "EIRP_dBW": 2.0,
+      "FSPL_dB": 154.0236249209525,
+      "P_rx_dBW": -140.0236249209525,
+      "C_N0_dBHz": 63.80516253185087,
+      "EbN0_actual_dB": 13.805162531850868,
+      "margin_dB": 3.8051625318508684
+    },
+    "status": "✅ 闭合"
+  },
+  {
+    "scenario": "GEO Ka频段高通量",
+    "input": {
+      "P_tx_dBW": 52.0,
+      "G_tx_dBi": 0.0,
+      "L_feed_dB": 0.0,
+      "f_GHz": 20.0,
+      "d_km": 36000.0,
+      "G_rx_dBi": 45.0,
+      "T_sys_K": 100.0,
+      "R_bps": 200000000.0,
+      "L_extra_dB": 6.0,
+      "EbN0_req_dB": 5.0
+    },
+    "output": {
+      "EIRP_dBW": 52.0,
+      "FSPL_dB": 209.58664992862538,
+      "P_rx_dBW": -118.58664992862538,
+      "C_N0_dBHz": 90.01335007137462,
+      "EbN0_actual_dB": 7.003050114734805,
+      "margin_dB": 2.0030501147348048
+    },
+    "status": "✅ 闭合"
+  },
+  {
+    "scenario": "GEO Ku DTH TV",
+    "input": {
+      "P_tx_dBW": 53.0,
+      "G_tx_dBi": 0.0,
+      "L_feed_dB": 0.0,
+      "f_GHz": 12.5,
+      "d_km": 38000.0,
+      "G_rx_dBi": 35.0,
+      "T_sys_K": 120.0,
+      "R_bps": 30000000.0,
+      "L_extra_dB": 2.0,
+      "EbN0_req_dB": 10.0
+    },
+    "output": {
+      "EIRP_dBW": 53.0,
+      "FSPL_dB": 205.9738721924973,
+      "P_rx_dBW": -119.97387219249731,
+      "C_N0_dBHz": 87.83431534702643,
+      "EbN0_actual_dB": 13.063102799829807,
+      "margin_dB": 3.0631027998298066
+    },
+    "status": "✅ 闭合"
+  },
+  {
+    "scenario": "深空 X频段探测",
+    "input": {
+      "P_tx_dBW": 13.0,
+      "G_tx_dBi": 35.0,
+      "L_feed_dB": 2.0,
+      "f_GHz": 8.4,
+      "d_km": 150000000.0,
+      "G_rx_dBi": 70.0,
+      "T_sys_K": 25.0,
+      "R_bps": 500000.0,
+      "L_extra_dB": 2.0,
+      "EbN0_req_dB": 2.5
+    },
+    "output": {
+      "EIRP_dBW": 46.0,
+      "FSPL_dB": 274.4474109023513,
+      "P_rx_dBW": -160.4474109023513,
+      "C_N0_dBHz": 54.173189010928326,
+      "EbN0_actual_dB": -2.816511032431862,
+      "margin_dB": -5.316511032431862
+    },
+    "status": "❌ 不闭合"
+  },
+  {
+    "scenario": "Starlink Ku下行（参考）",
+    "input": {
+      "P_tx_dBW": 10.0,
+      "G_tx_dBi": 27.7,
+      "L_feed_dB": 1.0,
+      "f_GHz": 11.7,
+      "d_km": 1123.4,
+      "G_rx_dBi": 32.8,
+      "T_sys_K": 300.0,
+      "R_bps": 800000000.0,
+      "L_extra_dB": 3.4,
+      "EbN0_req_dB": 0.0
+    },
+    "output": {
+      "EIRP_dBW": 36.7,
+      "FSPL_dB": 174.8144056257257,
+      "P_rx_dBW": -108.7144056257257,
+      "C_N0_dBHz": 95.11438182707766,
+      "EbN0_actual_dB": 6.083481957158227,
+      "margin_dB": 6.083481957158227
+    },
+    "status": "✅ 闭合"
+  }
+]

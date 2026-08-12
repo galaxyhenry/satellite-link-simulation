@@ -1,0 +1,19 @@
+# 屏蔽 Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# 屏蔽生成的图片（太大，不应上传）
+results/figures/*.png
+results/figures/*.jpg
+
+# 屏蔽 IDE 配置
+.vscode/
+.idea/
+
+# 屏蔽系统文件
+Thumbs.db
+.DS_Store
+
+# 测试数据（如需要可保留，但可传小文件示例）
+test_data/*.bin

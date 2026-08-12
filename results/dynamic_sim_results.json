@@ -1,0 +1,1320 @@
+{
+  "seeds": [
+    42,
+    123,
+    999
+  ],
+  "prob_levels": [
+    0.0,
+    0.00015
+  ],
+  "per_seed_results": [
+    {
+      "seed": 42,
+      "impairment_type": "burst",
+      "impairment_prob": 0.0,
+      "num_steps": 5,
+      "total_tx_frames": 21,
+      "total_frames": 21,
+      "crc_ok_frames": 21,
+      "crc_fail_frames": 0,
+      "ber": 0.009544468950490794,
+      "fer": 0.0,
+      "file_recovered": true,
+      "exact_match": true,
+      "compressed_size": 5131,
+      "recovered_compressed_size": 5131,
+      "recovery_rate": 1.0,
+      "per_step": [
+        {
+          "step": 0,
+          "time_s": 0.0,
+          "dist_km": 550.0,
+          "eb_n0_db": 12.286916558075802,
+          "rate_mbps": 800.0,
+          "fer": 0.0
+        },
+        {
+          "step": 1,
+          "time_s": 37.5,
+          "dist_km": 614.0385739744979,
+          "eb_n0_db": 11.330257259402401,
+          "rate_mbps": 800.0,
+          "fer": 0.0
+        },
+        {
+          "step": 2,
+          "time_s": 75.0,
+          "dist_km": 774.9499730301942,
+          "eb_n0_db": 9.30869699817498,
+          "rate_mbps": 800.0,
+          "fer": 0.0
+        },
+        {
+          "step": 3,
+          "time_s": 112.5,
+          "dist_km": 986.2222986293681,
+          "eb_n0_db": 7.214673992612205,
+          "rate_mbps": 800.0,
+          "fer": 0.0
+        },
+        {
+          "step": 4,
+          "time_s": 150.0,
+          "dist_km": 1221.7508817136106,
+          "eb_n0_db": 5.354517125518328,
+          "rate_mbps": 800.0,
+          "fer": 0.0
+        }
+      ],
+      "frame_results": [
+        {
+          "seq": 0,
+          "crc_ok": true,
+          "step": 0,
+          "dist_km": 550.0,
+          "eb_n0_db": 12.286916558075802
+        },
+        {
+          "seq": 1,
+          "crc_ok": true,
+          "step": 0,
+          "dist_km": 550.0,
+          "eb_n0_db": 12.286916558075802
+        },
+        {
+          "seq": 2,
+          "crc_ok": true,
+          "step": 0,
+          "dist_km": 550.0,
+          "eb_n0_db": 12.286916558075802
+        },
+        {
+          "seq": 3,
+          "crc_ok": true,
+          "step": 0,
+          "dist_km": 550.0,
+          "eb_n0_db": 12.286916558075802
+        },
+        {
+          "seq": 4,
+          "crc_ok": true,
+          "step": 0,
+          "dist_km": 550.0,
+          "eb_n0_db": 12.286916558075802
+        },
+        {
+          "seq": 5,
+          "crc_ok": true,
+          "step": 1,
+          "dist_km": 614.0385739744979,
+          "eb_n0_db": 11.330257259402401
+        },
+        {
+          "seq": 6,
+          "crc_ok": true,
+          "step": 1,
+          "dist_km": 614.0385739744979,
+          "eb_n0_db": 11.330257259402401
+        },
+        {
+          "seq": 7,
+          "crc_ok": true,
+          "step": 1,
+          "dist_km": 614.0385739744979,
+          "eb_n0_db": 11.330257259402401
+        },
+        {
+          "seq": 8,
+          "crc_ok": true,
+          "step": 1,
+          "dist_km": 614.0385739744979,
+          "eb_n0_db": 11.330257259402401
+        },
+        {
+          "seq": 9,
+          "crc_ok": true,
+          "step": 2,
+          "dist_km": 774.9499730301942,
+          "eb_n0_db": 9.30869699817498
+        },
+        {
+          "seq": 10,
+          "crc_ok": true,
+          "step": 2,
+          "dist_km": 774.9499730301942,
+          "eb_n0_db": 9.30869699817498
+        },
+        {
+          "seq": 11,
+          "crc_ok": true,
+          "step": 2,
+          "dist_km": 774.9499730301942,
+          "eb_n0_db": 9.30869699817498
+        },
+        {
+          "seq": 12,
+          "crc_ok": true,
+          "step": 2,
+          "dist_km": 774.9499730301942,
+          "eb_n0_db": 9.30869699817498
+        },
+        {
+          "seq": 13,
+          "crc_ok": true,
+          "step": 3,
+          "dist_km": 986.2222986293681,
+          "eb_n0_db": 7.214673992612205
+        },
+        {
+          "seq": 14,
+          "crc_ok": true,
+          "step": 3,
+          "dist_km": 986.2222986293681,
+          "eb_n0_db": 7.214673992612205
+        },
+        {
+          "seq": 15,
+          "crc_ok": true,
+          "step": 3,
+          "dist_km": 986.2222986293681,
+          "eb_n0_db": 7.214673992612205
+        },
+        {
+          "seq": 16,
+          "crc_ok": true,
+          "step": 3,
+          "dist_km": 986.2222986293681,
+          "eb_n0_db": 7.214673992612205
+        },
+        {
+          "seq": 17,
+          "crc_ok": true,
+          "step": 4,
+          "dist_km": 1221.7508817136106,
+          "eb_n0_db": 5.354517125518328
+        },
+        {
+          "seq": 18,
+          "crc_ok": true,
+          "step": 4,
+          "dist_km": 1221.7508817136106,
+          "eb_n0_db": 5.354517125518328
+        },
+        {
+          "seq": 19,
+          "crc_ok": true,
+          "step": 4,
+          "dist_km": 1221.7508817136106,
+          "eb_n0_db": 5.354517125518328
+        },
+        {
+          "seq": 20,
+          "crc_ok": true,
+          "step": 4,
+          "dist_km": 1221.7508817136106,
+          "eb_n0_db": 5.354517125518328
+        }
+      ],
+      "agent_decisions": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "agent_avg_rate_mbps": null
+    },
+    {
+      "seed": 123,
+      "impairment_type": "burst",
+      "impairment_prob": 0.0,
+      "num_steps": 5,
+      "total_tx_frames": 21,
+      "total_frames": 21,
+      "crc_ok_frames": 20,
+      "crc_fail_frames": 1,
+      "ber": 0.008858232472717864,
+      "fer": 0.047619047619047616,
+      "file_recovered": false,
+      "exact_match": false,
+      "compressed_size": 5131,
+      "recovered_compressed_size": 4875,
+      "recovery_rate": 0.0,
+      "per_step": [
+        {
+          "step": 0,
+          "time_s": 0.0,
+          "dist_km": 550.0,
+          "eb_n0_db": 12.286916558075802,
+          "rate_mbps": 800.0,
+          "fer": 0.0
+        },
+        {
+          "step": 1,
+          "time_s": 37.5,
+          "dist_km": 614.0385739744979,
+          "eb_n0_db": 11.330257259402401,
+          "rate_mbps": 800.0,
+          "fer": 0.0
+        },
+        {
+          "step": 2,
+          "time_s": 75.0,
+          "dist_km": 774.9499730301942,
+          "eb_n0_db": 9.30869699817498,
+          "rate_mbps": 800.0,
+          "fer": 0.0
+        },
+        {
+          "step": 3,
+          "time_s": 112.5,
+          "dist_km": 986.2222986293681,
+          "eb_n0_db": 7.214673992612205,
+          "rate_mbps": 800.0,
+          "fer": 0.0
+        },
+        {
+          "step": 4,
+          "time_s": 150.0,
+          "dist_km": 1221.7508817136106,
+          "eb_n0_db": 5.354517125518328,
+          "rate_mbps": 800.0,
+          "fer": 0.25
+        }
+      ],
+      "frame_results": [
+        {
+          "seq": 0,
+          "crc_ok": true,
+          "step": 0,
+          "dist_km": 550.0,
+          "eb_n0_db": 12.286916558075802
+        },
+        {
+          "seq": 1,
+          "crc_ok": true,
+          "step": 0,
+          "dist_km": 550.0,
+          "eb_n0_db": 12.286916558075802
+        },
+        {
+          "seq": 2,
+          "crc_ok": true,
+          "step": 0,
+          "dist_km": 550.0,
+          "eb_n0_db": 12.286916558075802
+        },
+        {
+          "seq": 3,
+          "crc_ok": true,
+          "step": 0,
+          "dist_km": 550.0,
+          "eb_n0_db": 12.286916558075802
+        },
+        {
+          "seq": 4,
+          "crc_ok": true,
+          "step": 0,
+          "dist_km": 550.0,
+          "eb_n0_db": 12.286916558075802
+        },
+        {
+          "seq": 5,
+          "crc_ok": true,
+          "step": 1,
+          "dist_km": 614.0385739744979,
+          "eb_n0_db": 11.330257259402401
+        },
+        {
+          "seq": 6,
+          "crc_ok": true,
+          "step": 1,
+          "dist_km": 614.0385739744979,
+          "eb_n0_db": 11.330257259402401
+        },
+        {
+          "seq": 7,
+          "crc_ok": true,
+          "step": 1,
+          "dist_km": 614.0385739744979,
+          "eb_n0_db": 11.330257259402401
+        },
+        {
+          "seq": 8,
+          "crc_ok": true,
+          "step": 1,
+          "dist_km": 614.0385739744979,
+          "eb_n0_db": 11.330257259402401
+        },
+        {
+          "seq": 9,
+          "crc_ok": true,
+          "step": 2,
+          "dist_km": 774.9499730301942,
+          "eb_n0_db": 9.30869699817498
+        },
+        {
+          "seq": 10,
+          "crc_ok": true,
+          "step": 2,
+          "dist_km": 774.9499730301942,
+          "eb_n0_db": 9.30869699817498
+        },
+        {
+          "seq": 11,
+          "crc_ok": true,
+          "step": 2,
+          "dist_km": 774.9499730301942,
+          "eb_n0_db": 9.30869699817498
+        },
+        {
+          "seq": 12,
+          "crc_ok": true,
+          "step": 2,
+          "dist_km": 774.9499730301942,
+          "eb_n0_db": 9.30869699817498
+        },
+        {
+          "seq": 13,
+          "crc_ok": true,
+          "step": 3,
+          "dist_km": 986.2222986293681,
+          "eb_n0_db": 7.214673992612205
+        },
+        {
+          "seq": 14,
+          "crc_ok": true,
+          "step": 3,
+          "dist_km": 986.2222986293681,
+          "eb_n0_db": 7.214673992612205
+        },
+        {
+          "seq": 15,
+          "crc_ok": true,
+          "step": 3,
+          "dist_km": 986.2222986293681,
+          "eb_n0_db": 7.214673992612205
+        },
+        {
+          "seq": 16,
+          "crc_ok": true,
+          "step": 3,
+          "dist_km": 986.2222986293681,
+          "eb_n0_db": 7.214673992612205
+        },
+        {
+          "seq": 17,
+          "crc_ok": true,
+          "step": 4,
+          "dist_km": 1221.7508817136106,
+          "eb_n0_db": 5.354517125518328
+        },
+        {
+          "seq": 18,
+          "crc_ok": true,
+          "step": 4,
+          "dist_km": 1221.7508817136106,
+          "eb_n0_db": 5.354517125518328
+        },
+        {
+          "seq": 19,
+          "crc_ok": false,
+          "step": 4,
+          "dist_km": 1221.7508817136106,
+          "eb_n0_db": 5.354517125518328
+        },
+        {
+          "seq": 20,
+          "crc_ok": true,
+          "step": 4,
+          "dist_km": 1221.7508817136106,
+          "eb_n0_db": 5.354517125518328
+        }
+      ],
+      "agent_decisions": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "agent_avg_rate_mbps": null
+    },
+    {
+      "seed": 999,
+      "impairment_type": "burst",
+      "impairment_prob": 0.0,
+      "num_steps": 5,
+      "total_tx_frames": 21,
+      "total_frames": 21,
+      "crc_ok_frames": 21,
+      "crc_fail_frames": 0,
+      "ber": 0.009271076279920583,
+      "fer": 0.0,
+      "file_recovered": true,
+      "exact_match": true,
+      "compressed_size": 5131,
+      "recovered_compressed_size": 5131,
+      "recovery_rate": 1.0,
+      "per_step": [
+        {
+          "step": 0,
+          "time_s": 0.0,
+          "dist_km": 550.0,
+          "eb_n0_db": 12.286916558075802,
+          "rate_mbps": 800.0,
+          "fer": 0.0
+        },
+        {
+          "step": 1,
+          "time_s": 37.5,
+          "dist_km": 614.0385739744979,
+          "eb_n0_db": 11.330257259402401,
+          "rate_mbps": 800.0,
+          "fer": 0.0
+        },
+        {
+          "step": 2,
+          "time_s": 75.0,
+          "dist_km": 774.9499730301942,
+          "eb_n0_db": 9.30869699817498,
+          "rate_mbps": 800.0,
+          "fer": 0.0
+        },
+        {
+          "step": 3,
+          "time_s": 112.5,
+          "dist_km": 986.2222986293681,
+          "eb_n0_db": 7.214673992612205,
+          "rate_mbps": 800.0,
+          "fer": 0.0
+        },
+        {
+          "step": 4,
+          "time_s": 150.0,
+          "dist_km": 1221.7508817136106,
+          "eb_n0_db": 5.354517125518328,
+          "rate_mbps": 800.0,
+          "fer": 0.0
+        }
+      ],
+      "frame_results": [
+        {
+          "seq": 0,
+          "crc_ok": true,
+          "step": 0,
+          "dist_km": 550.0,
+          "eb_n0_db": 12.286916558075802
+        },
+        {
+          "seq": 1,
+          "crc_ok": true,
+          "step": 0,
+          "dist_km": 550.0,
+          "eb_n0_db": 12.286916558075802
+        },
+        {
+          "seq": 2,
+          "crc_ok": true,
+          "step": 0,
+          "dist_km": 550.0,
+          "eb_n0_db": 12.286916558075802
+        },
+        {
+          "seq": 3,
+          "crc_ok": true,
+          "step": 0,
+          "dist_km": 550.0,
+          "eb_n0_db": 12.286916558075802
+        },
+        {
+          "seq": 4,
+          "crc_ok": true,
+          "step": 0,
+          "dist_km": 550.0,
+          "eb_n0_db": 12.286916558075802
+        },
+        {
+          "seq": 5,
+          "crc_ok": true,
+          "step": 1,
+          "dist_km": 614.0385739744979,
+          "eb_n0_db": 11.330257259402401
+        },
+        {
+          "seq": 6,
+          "crc_ok": true,
+          "step": 1,
+          "dist_km": 614.0385739744979,
+          "eb_n0_db": 11.330257259402401
+        },
+        {
+          "seq": 7,
+          "crc_ok": true,
+          "step": 1,
+          "dist_km": 614.0385739744979,
+          "eb_n0_db": 11.330257259402401
+        },
+        {
+          "seq": 8,
+          "crc_ok": true,
+          "step": 1,
+          "dist_km": 614.0385739744979,
+          "eb_n0_db": 11.330257259402401
+        },
+        {
+          "seq": 9,
+          "crc_ok": true,
+          "step": 2,
+          "dist_km": 774.9499730301942,
+          "eb_n0_db": 9.30869699817498
+        },
+        {
+          "seq": 10,
+          "crc_ok": true,
+          "step": 2,
+          "dist_km": 774.9499730301942,
+          "eb_n0_db": 9.30869699817498
+        },
+        {
+          "seq": 11,
+          "crc_ok": true,
+          "step": 2,
+          "dist_km": 774.9499730301942,
+          "eb_n0_db": 9.30869699817498
+        },
+        {
+          "seq": 12,
+          "crc_ok": true,
+          "step": 2,
+          "dist_km": 774.9499730301942,
+          "eb_n0_db": 9.30869699817498
+        },
+        {
+          "seq": 13,
+          "crc_ok": true,
+          "step": 3,
+          "dist_km": 986.2222986293681,
+          "eb_n0_db": 7.214673992612205
+        },
+        {
+          "seq": 14,
+          "crc_ok": true,
+          "step": 3,
+          "dist_km": 986.2222986293681,
+          "eb_n0_db": 7.214673992612205
+        },
+        {
+          "seq": 15,
+          "crc_ok": true,
+          "step": 3,
+          "dist_km": 986.2222986293681,
+          "eb_n0_db": 7.214673992612205
+        },
+        {
+          "seq": 16,
+          "crc_ok": true,
+          "step": 3,
+          "dist_km": 986.2222986293681,
+          "eb_n0_db": 7.214673992612205
+        },
+        {
+          "seq": 17,
+          "crc_ok": true,
+          "step": 4,
+          "dist_km": 1221.7508817136106,
+          "eb_n0_db": 5.354517125518328
+        },
+        {
+          "seq": 18,
+          "crc_ok": true,
+          "step": 4,
+          "dist_km": 1221.7508817136106,
+          "eb_n0_db": 5.354517125518328
+        },
+        {
+          "seq": 19,
+          "crc_ok": true,
+          "step": 4,
+          "dist_km": 1221.7508817136106,
+          "eb_n0_db": 5.354517125518328
+        },
+        {
+          "seq": 20,
+          "crc_ok": true,
+          "step": 4,
+          "dist_km": 1221.7508817136106,
+          "eb_n0_db": 5.354517125518328
+        }
+      ],
+      "agent_decisions": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "agent_avg_rate_mbps": null
+    },
+    {
+      "seed": 42,
+      "impairment_type": "burst",
+      "impairment_prob": 0.00015,
+      "num_steps": 5,
+      "total_tx_frames": 21,
+      "total_frames": 21,
+      "crc_ok_frames": 17,
+      "crc_fail_frames": 4,
+      "ber": 0.010135999497623449,
+      "fer": 0.19047619047619047,
+      "file_recovered": false,
+      "exact_match": false,
+      "compressed_size": 5131,
+      "recovered_compressed_size": 4107,
+      "recovery_rate": 0.0,
+      "per_step": [
+        {
+          "step": 0,
+          "time_s": 0.0,
+          "dist_km": 550.0,
+          "eb_n0_db": 12.286916558075802,
+          "rate_mbps": 800.0,
+          "fer": 0.0
+        },
+        {
+          "step": 1,
+          "time_s": 37.5,
+          "dist_km": 614.0385739744979,
+          "eb_n0_db": 11.330257259402401,
+          "rate_mbps": 800.0,
+          "fer": 0.5
+        },
+        {
+          "step": 2,
+          "time_s": 75.0,
+          "dist_km": 774.9499730301942,
+          "eb_n0_db": 9.30869699817498,
+          "rate_mbps": 800.0,
+          "fer": 0.25
+        },
+        {
+          "step": 3,
+          "time_s": 112.5,
+          "dist_km": 986.2222986293681,
+          "eb_n0_db": 7.214673992612205,
+          "rate_mbps": 800.0,
+          "fer": 0.0
+        },
+        {
+          "step": 4,
+          "time_s": 150.0,
+          "dist_km": 1221.7508817136106,
+          "eb_n0_db": 5.354517125518328,
+          "rate_mbps": 800.0,
+          "fer": 0.25
+        }
+      ],
+      "frame_results": [
+        {
+          "seq": 0,
+          "crc_ok": true,
+          "step": 0,
+          "dist_km": 550.0,
+          "eb_n0_db": 12.286916558075802
+        },
+        {
+          "seq": 1,
+          "crc_ok": true,
+          "step": 0,
+          "dist_km": 550.0,
+          "eb_n0_db": 12.286916558075802
+        },
+        {
+          "seq": 2,
+          "crc_ok": true,
+          "step": 0,
+          "dist_km": 550.0,
+          "eb_n0_db": 12.286916558075802
+        },
+        {
+          "seq": 3,
+          "crc_ok": true,
+          "step": 0,
+          "dist_km": 550.0,
+          "eb_n0_db": 12.286916558075802
+        },
+        {
+          "seq": 4,
+          "crc_ok": true,
+          "step": 0,
+          "dist_km": 550.0,
+          "eb_n0_db": 12.286916558075802
+        },
+        {
+          "seq": 5,
+          "crc_ok": false,
+          "step": 1,
+          "dist_km": 614.0385739744979,
+          "eb_n0_db": 11.330257259402401
+        },
+        {
+          "seq": 6,
+          "crc_ok": true,
+          "step": 1,
+          "dist_km": 614.0385739744979,
+          "eb_n0_db": 11.330257259402401
+        },
+        {
+          "seq": 7,
+          "crc_ok": true,
+          "step": 1,
+          "dist_km": 614.0385739744979,
+          "eb_n0_db": 11.330257259402401
+        },
+        {
+          "seq": 8,
+          "crc_ok": false,
+          "step": 1,
+          "dist_km": 614.0385739744979,
+          "eb_n0_db": 11.330257259402401
+        },
+        {
+          "seq": 9,
+          "crc_ok": true,
+          "step": 2,
+          "dist_km": 774.9499730301942,
+          "eb_n0_db": 9.30869699817498
+        },
+        {
+          "seq": 10,
+          "crc_ok": true,
+          "step": 2,
+          "dist_km": 774.9499730301942,
+          "eb_n0_db": 9.30869699817498
+        },
+        {
+          "seq": 11,
+          "crc_ok": true,
+          "step": 2,
+          "dist_km": 774.9499730301942,
+          "eb_n0_db": 9.30869699817498
+        },
+        {
+          "seq": 12,
+          "crc_ok": false,
+          "step": 2,
+          "dist_km": 774.9499730301942,
+          "eb_n0_db": 9.30869699817498
+        },
+        {
+          "seq": 13,
+          "crc_ok": true,
+          "step": 3,
+          "dist_km": 986.2222986293681,
+          "eb_n0_db": 7.214673992612205
+        },
+        {
+          "seq": 14,
+          "crc_ok": true,
+          "step": 3,
+          "dist_km": 986.2222986293681,
+          "eb_n0_db": 7.214673992612205
+        },
+        {
+          "seq": 15,
+          "crc_ok": true,
+          "step": 3,
+          "dist_km": 986.2222986293681,
+          "eb_n0_db": 7.214673992612205
+        },
+        {
+          "seq": 16,
+          "crc_ok": true,
+          "step": 3,
+          "dist_km": 986.2222986293681,
+          "eb_n0_db": 7.214673992612205
+        },
+        {
+          "seq": 17,
+          "crc_ok": true,
+          "step": 4,
+          "dist_km": 1221.7508817136106,
+          "eb_n0_db": 5.354517125518328
+        },
+        {
+          "seq": 18,
+          "crc_ok": true,
+          "step": 4,
+          "dist_km": 1221.7508817136106,
+          "eb_n0_db": 5.354517125518328
+        },
+        {
+          "seq": 19,
+          "crc_ok": false,
+          "step": 4,
+          "dist_km": 1221.7508817136106,
+          "eb_n0_db": 5.354517125518328
+        },
+        {
+          "seq": 20,
+          "crc_ok": true,
+          "step": 4,
+          "dist_km": 1221.7508817136106,
+          "eb_n0_db": 5.354517125518328
+        }
+      ],
+      "agent_decisions": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "agent_avg_rate_mbps": null
+    },
+    {
+      "seed": 123,
+      "impairment_type": "burst",
+      "impairment_prob": 0.00015,
+      "num_steps": 5,
+      "total_tx_frames": 21,
+      "total_frames": 20,
+      "crc_ok_frames": 15,
+      "crc_fail_frames": 5,
+      "ber": 0.009682381503775941,
+      "fer": 0.25,
+      "file_recovered": false,
+      "exact_match": false,
+      "compressed_size": 5131,
+      "recovered_compressed_size": 3595,
+      "recovery_rate": 0.0,
+      "per_step": [
+        {
+          "step": 0,
+          "time_s": 0.0,
+          "dist_km": 550.0,
+          "eb_n0_db": 12.286916558075802,
+          "rate_mbps": 800.0,
+          "fer": 0.0
+        },
+        {
+          "step": 1,
+          "time_s": 37.5,
+          "dist_km": 614.0385739744979,
+          "eb_n0_db": 11.330257259402401,
+          "rate_mbps": 800.0,
+          "fer": 0.25
+        },
+        {
+          "step": 2,
+          "time_s": 75.0,
+          "dist_km": 774.9499730301942,
+          "eb_n0_db": 9.30869699817498,
+          "rate_mbps": 800.0,
+          "fer": 0.3333333333333333
+        },
+        {
+          "step": 3,
+          "time_s": 112.5,
+          "dist_km": 986.2222986293681,
+          "eb_n0_db": 7.214673992612205,
+          "rate_mbps": 800.0,
+          "fer": 0.5
+        },
+        {
+          "step": 4,
+          "time_s": 150.0,
+          "dist_km": 1221.7508817136106,
+          "eb_n0_db": 5.354517125518328,
+          "rate_mbps": 800.0,
+          "fer": 0.25
+        }
+      ],
+      "frame_results": [
+        {
+          "seq": 0,
+          "crc_ok": true,
+          "step": 0,
+          "dist_km": 550.0,
+          "eb_n0_db": 12.286916558075802
+        },
+        {
+          "seq": 1,
+          "crc_ok": true,
+          "step": 0,
+          "dist_km": 550.0,
+          "eb_n0_db": 12.286916558075802
+        },
+        {
+          "seq": 2,
+          "crc_ok": true,
+          "step": 0,
+          "dist_km": 550.0,
+          "eb_n0_db": 12.286916558075802
+        },
+        {
+          "seq": 3,
+          "crc_ok": true,
+          "step": 0,
+          "dist_km": 550.0,
+          "eb_n0_db": 12.286916558075802
+        },
+        {
+          "seq": 4,
+          "crc_ok": true,
+          "step": 0,
+          "dist_km": 550.0,
+          "eb_n0_db": 12.286916558075802
+        },
+        {
+          "seq": 5,
+          "crc_ok": true,
+          "step": 1,
+          "dist_km": 614.0385739744979,
+          "eb_n0_db": 11.330257259402401
+        },
+        {
+          "seq": 6,
+          "crc_ok": false,
+          "step": 1,
+          "dist_km": 614.0385739744979,
+          "eb_n0_db": 11.330257259402401
+        },
+        {
+          "seq": 7,
+          "crc_ok": true,
+          "step": 1,
+          "dist_km": 614.0385739744979,
+          "eb_n0_db": 11.330257259402401
+        },
+        {
+          "seq": 8,
+          "crc_ok": true,
+          "step": 1,
+          "dist_km": 614.0385739744979,
+          "eb_n0_db": 11.330257259402401
+        },
+        {
+          "seq": 10,
+          "crc_ok": false,
+          "step": 2,
+          "dist_km": 774.9499730301942,
+          "eb_n0_db": 9.30869699817498
+        },
+        {
+          "seq": 11,
+          "crc_ok": true,
+          "step": 2,
+          "dist_km": 774.9499730301942,
+          "eb_n0_db": 9.30869699817498
+        },
+        {
+          "seq": 12,
+          "crc_ok": true,
+          "step": 2,
+          "dist_km": 774.9499730301942,
+          "eb_n0_db": 9.30869699817498
+        },
+        {
+          "seq": 13,
+          "crc_ok": false,
+          "step": 3,
+          "dist_km": 986.2222986293681,
+          "eb_n0_db": 7.214673992612205
+        },
+        {
+          "seq": 14,
+          "crc_ok": false,
+          "step": 3,
+          "dist_km": 986.2222986293681,
+          "eb_n0_db": 7.214673992612205
+        },
+        {
+          "seq": 15,
+          "crc_ok": true,
+          "step": 3,
+          "dist_km": 986.2222986293681,
+          "eb_n0_db": 7.214673992612205
+        },
+        {
+          "seq": 16,
+          "crc_ok": true,
+          "step": 3,
+          "dist_km": 986.2222986293681,
+          "eb_n0_db": 7.214673992612205
+        },
+        {
+          "seq": 17,
+          "crc_ok": true,
+          "step": 4,
+          "dist_km": 1221.7508817136106,
+          "eb_n0_db": 5.354517125518328
+        },
+        {
+          "seq": 18,
+          "crc_ok": true,
+          "step": 4,
+          "dist_km": 1221.7508817136106,
+          "eb_n0_db": 5.354517125518328
+        },
+        {
+          "seq": 19,
+          "crc_ok": false,
+          "step": 4,
+          "dist_km": 1221.7508817136106,
+          "eb_n0_db": 5.354517125518328
+        },
+        {
+          "seq": 20,
+          "crc_ok": true,
+          "step": 4,
+          "dist_km": 1221.7508817136106,
+          "eb_n0_db": 5.354517125518328
+        }
+      ],
+      "agent_decisions": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "agent_avg_rate_mbps": null
+    },
+    {
+      "seed": 999,
+      "impairment_type": "burst",
+      "impairment_prob": 0.00015,
+      "num_steps": 5,
+      "total_tx_frames": 21,
+      "total_frames": 21,
+      "crc_ok_frames": 18,
+      "crc_fail_frames": 3,
+      "ber": 0.009956700432762736,
+      "fer": 0.14285714285714285,
+      "file_recovered": false,
+      "exact_match": false,
+      "compressed_size": 5131,
+      "recovered_compressed_size": 4363,
+      "recovery_rate": 0.0,
+      "per_step": [
+        {
+          "step": 0,
+          "time_s": 0.0,
+          "dist_km": 550.0,
+          "eb_n0_db": 12.286916558075802,
+          "rate_mbps": 800.0,
+          "fer": 0.0
+        },
+        {
+          "step": 1,
+          "time_s": 37.5,
+          "dist_km": 614.0385739744979,
+          "eb_n0_db": 11.330257259402401,
+          "rate_mbps": 800.0,
+          "fer": 0.25
+        },
+        {
+          "step": 2,
+          "time_s": 75.0,
+          "dist_km": 774.9499730301942,
+          "eb_n0_db": 9.30869699817498,
+          "rate_mbps": 800.0,
+          "fer": 0.25
+        },
+        {
+          "step": 3,
+          "time_s": 112.5,
+          "dist_km": 986.2222986293681,
+          "eb_n0_db": 7.214673992612205,
+          "rate_mbps": 800.0,
+          "fer": 0.25
+        },
+        {
+          "step": 4,
+          "time_s": 150.0,
+          "dist_km": 1221.7508817136106,
+          "eb_n0_db": 5.354517125518328,
+          "rate_mbps": 800.0,
+          "fer": 0.0
+        }
+      ],
+      "frame_results": [
+        {
+          "seq": 0,
+          "crc_ok": true,
+          "step": 0,
+          "dist_km": 550.0,
+          "eb_n0_db": 12.286916558075802
+        },
+        {
+          "seq": 1,
+          "crc_ok": true,
+          "step": 0,
+          "dist_km": 550.0,
+          "eb_n0_db": 12.286916558075802
+        },
+        {
+          "seq": 2,
+          "crc_ok": true,
+          "step": 0,
+          "dist_km": 550.0,
+          "eb_n0_db": 12.286916558075802
+        },
+        {
+          "seq": 3,
+          "crc_ok": true,
+          "step": 0,
+          "dist_km": 550.0,
+          "eb_n0_db": 12.286916558075802
+        },
+        {
+          "seq": 4,
+          "crc_ok": true,
+          "step": 0,
+          "dist_km": 550.0,
+          "eb_n0_db": 12.286916558075802
+        },
+        {
+          "seq": 5,
+          "crc_ok": true,
+          "step": 1,
+          "dist_km": 614.0385739744979,
+          "eb_n0_db": 11.330257259402401
+        },
+        {
+          "seq": 6,
+          "crc_ok": false,
+          "step": 1,
+          "dist_km": 614.0385739744979,
+          "eb_n0_db": 11.330257259402401
+        },
+        {
+          "seq": 7,
+          "crc_ok": true,
+          "step": 1,
+          "dist_km": 614.0385739744979,
+          "eb_n0_db": 11.330257259402401
+        },
+        {
+          "seq": 8,
+          "crc_ok": true,
+          "step": 1,
+          "dist_km": 614.0385739744979,
+          "eb_n0_db": 11.330257259402401
+        },
+        {
+          "seq": 9,
+          "crc_ok": true,
+          "step": 2,
+          "dist_km": 774.9499730301942,
+          "eb_n0_db": 9.30869699817498
+        },
+        {
+          "seq": 10,
+          "crc_ok": false,
+          "step": 2,
+          "dist_km": 774.9499730301942,
+          "eb_n0_db": 9.30869699817498
+        },
+        {
+          "seq": 11,
+          "crc_ok": true,
+          "step": 2,
+          "dist_km": 774.9499730301942,
+          "eb_n0_db": 9.30869699817498
+        },
+        {
+          "seq": 12,
+          "crc_ok": true,
+          "step": 2,
+          "dist_km": 774.9499730301942,
+          "eb_n0_db": 9.30869699817498
+        },
+        {
+          "seq": 13,
+          "crc_ok": true,
+          "step": 3,
+          "dist_km": 986.2222986293681,
+          "eb_n0_db": 7.214673992612205
+        },
+        {
+          "seq": 14,
+          "crc_ok": true,
+          "step": 3,
+          "dist_km": 986.2222986293681,
+          "eb_n0_db": 7.214673992612205
+        },
+        {
+          "seq": 15,
+          "crc_ok": false,
+          "step": 3,
+          "dist_km": 986.2222986293681,
+          "eb_n0_db": 7.214673992612205
+        },
+        {
+          "seq": 16,
+          "crc_ok": true,
+          "step": 3,
+          "dist_km": 986.2222986293681,
+          "eb_n0_db": 7.214673992612205
+        },
+        {
+          "seq": 17,
+          "crc_ok": true,
+          "step": 4,
+          "dist_km": 1221.7508817136106,
+          "eb_n0_db": 5.354517125518328
+        },
+        {
+          "seq": 18,
+          "crc_ok": true,
+          "step": 4,
+          "dist_km": 1221.7508817136106,
+          "eb_n0_db": 5.354517125518328
+        },
+        {
+          "seq": 19,
+          "crc_ok": true,
+          "step": 4,
+          "dist_km": 1221.7508817136106,
+          "eb_n0_db": 5.354517125518328
+        },
+        {
+          "seq": 20,
+          "crc_ok": true,
+          "step": 4,
+          "dist_km": 1221.7508817136106,
+          "eb_n0_db": 5.354517125518328
+        }
+      ],
+      "agent_decisions": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "agent_avg_rate_mbps": null
+    }
+  ],
+  "summary_by_prob": {
+    "0.0": {
+      "ber_mean": 0.009224592567709746,
+      "ber_std": 0.00028207644056440237,
+      "fer_mean": 0.015873015873015872,
+      "fer_std": 0.022447834323382456,
+      "recovery_rate_mean": 0.6666666666666666,
+      "recovery_rate_std": 0.4714045207910317
+    },
+    "0.00015": {
+      "ber_mean": 0.009925027144720709,
+      "ber_std": 0.0001865381443871544,
+      "fer_mean": 0.19444444444444442,
+      "fer_std": 0.04383079768725104,
+      "recovery_rate_mean": 0.0,
+      "recovery_rate_std": 0.0
+    }
+  }
+}

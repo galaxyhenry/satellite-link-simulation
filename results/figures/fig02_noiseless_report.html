@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>Eb/N0 = 100 dB 无噪声验证</title>
+<style>
+  body { font-family: "Segoe UI", "Microsoft YaHei", sans-serif; max-width: 720px; margin: 40px auto; padding: 20px; line-height: 1.6; }
+  h1 { color: #2C3E50; border-bottom: 2px solid #3498DB; padding-bottom: 10px; }
+  table { width: 100%; border-collapse: collapse; margin: 20px 0; }
+  th, td { padding: 12px 16px; text-align: left; border-bottom: 1px solid #ddd; }
+  th { background: #ECF0F1; color: #2C3E50; }
+  .highlight { background-color: #D5F5E3; color: #27AE60; font-weight: bold; }
+  .pass { color: #27AE60; font-weight: bold; }
+  .fail { color: #E74C3C; font-weight: bold; }
+  .summary { background: #F8F9FA; padding: 16px; border-radius: 6px; margin-top: 20px; }
+</style>
+</head>
+<body>
+<h1>Eb/N0 = 100 dB 无噪声验证报告</h1>
+<p><strong>测试目的：</strong>证明编解码器、帧同步、CRC 逻辑无 Bug。</p>
+<table>
+  <tr><th>指标</th><th>数值</th></tr>
+  <tr><td>Eb/N0</td><td>100.0 dB</td></tr>
+  <tr><td>总帧数</td><td>5</td></tr>
+  <tr><td>CRC 正确</td><td>5</td></tr>
+  <tr><td>CRC 错误</td><td>0</td></tr>
+  <tr><td>文件恢复</td><td>成功</td></tr>
+  <tr class="highlight"><td>逐字节一致</td><td class="pass">是 ✓</td></tr>
+  <tr><td>字节误码率</td><td>0.000000</td></tr>
+  <tr><td>估计相位偏差</td><td>15.00°</td></tr>
+</table>
+<div class="summary">
+  <strong>结论：</strong>Eb/N0 = 100 dB 条件下，1 KB 随机文件经压缩→组帧→CRC→卷积编码→BPSK→AWGN→
+  相位补偿→解调→帧同步→Viterbi→CRC 检错→重组→解压全流程后，
+  <span class="pass">与原文件逐字节完全一致</span>。铁律验证通过。
+</div>
+</body>
+</html>

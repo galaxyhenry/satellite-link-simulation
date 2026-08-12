@@ -1,0 +1,31 @@
+{
+  "seeds": [
+    42,
+    123,
+    999
+  ],
+  "impairment_prob": 0.00015,
+  "baseline": {
+    "recovery_rate_mean": 0.0,
+    "recovery_rate_std": 0.0,
+    "ber_mean": 0.009925027144720709,
+    "ber_std": 0.0001865381443871544,
+    "fer_mean": 0.19444444444444442,
+    "fer_std": 0.04383079768725104,
+    "fixed_rate_mbps": 800.0
+  },
+  "with_agent": {
+    "recovery_rate_mean": 0.0,
+    "recovery_rate_std": 0.0,
+    "ber_mean": 0.0009522648979809826,
+    "ber_std": 0.00011132014898493912,
+    "fer_mean": 0.17777777777777778,
+    "fer_std": 0.024996850393688295,
+    "avg_rate_mbps": 509.1104067916452
+  },
+  "improvement": {
+    "recovery_rate_improvement_pct": 0.0,
+    "ber_reduction_pct": 90.40541769714446,
+    "fer_reduction_pct": 8.571428571428557
+  }
+}
