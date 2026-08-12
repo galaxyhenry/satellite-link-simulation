@@ -182,7 +182,7 @@ python plot_all_figures.py
 
 ---
 
-## 答辩要点
+## 要点
 
 ### 核心机制
 - 链路预算：标准 Friis 公式 + dB 运算
@@ -206,8 +206,3 @@ python plot_all_figures.py
 - 未实现交织（Interleaving），突发误码影响集中
 - 可引入 RS 码或 Turbo 码增强纠错能力
 - Agent 可扩展为在线强化学习策略
-
-## 作者
-
-西安电子科技大学 通信工程学院 通信工程教改班
-学号：23009101528
